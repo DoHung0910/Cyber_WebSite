@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CyberPunk - Trang Chủ</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;900&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Orbitron', sans-serif;
+      background: #0d0d0d;
+      color: #fff;
+      padding: 20px 40px;
+    }
+
+    header {
+      background-color: #000;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #00ffe1;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 {
+      font-size: 36px;
+      color: #f9ff00;
+      letter-spacing: 2px;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 30px;
+    }
+
+    nav ul li {
+      position: relative;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #00ffe1;
+      font-weight: bold;
+      font-size: 16px;
+      transition: 0.3s;
+      cursor: pointer;
+    }
+
+    nav ul li a:hover {
+      color: #f9ff00;
+    }
+
+    .dropdown {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      background: #1a1a1a;
+      border: 2px solid #00ffe1;
+      border-radius: 10px;
+      box-shadow: 0 0 15px #00ffe1;
+      min-width: 300px;
+      padding: 10px;
+      display: none;
+      z-index: 999;
+    }
+
+    .auth-tabs {
+      display: flex;
+      justify-content: space-around;
+      margin-bottom: 10px;
+    }
+
+    .auth-tab {
+      color: #00ffe1;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .auth-tab:hover {
+      color: #f9ff00;
+    }
+
+    .form-box {
+      display: none;
+    }
+
+    .form-box.active {
+      display: block;
+    }
+
+    .form-box input {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 10px;
+      background: #000;
+      color: #fff;
+      border: 1px solid #00ffe1;
+      border-radius: 5px;
+    }
+
+    .form-box button {
+      width: 100%;
+      padding: 10px;
+      background: #00ffe1;
+      color: #000;
+      border: none;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .form-box button:hover {
+      background: #f9ff00;
+    }
+
+    main {
+      margin-top: 40px;
+    }
+
+    .vertical-section {
+      margin-bottom: 40px;
+      border: 2px solid #00ffe1;
+      border-radius: 15px;
+      overflow: hidden;
+      background-color: #1a1a1a;
+      box-shadow: 0 0 20px #00ffe1;
+    }
+
+    .section-image {
+      width: 100%;
+      height: 400px;
+      background-size: cover;
+      background-position: center;
+    }
+
+    .section-content {
+      padding: 30px;
+    }
+
+    .section-content h2 {
+      font-size: 28px;
+      color: #f9ff00;
+      margin-bottom: 10px;
+    }
+
+    .section-content p {
+      font-size: 16px;
+      color: #ccc;
+    }
+
+    footer {
+      background: #000;
+      color: #aaa;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      border-top: 2px solid #00ffe1;
+    }
+
+    .sitemap a {
+      margin: 0 10px;
+      color: #00ffe1;
+      text-decoration: none;
+    }
+
+    .sitemap a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>CyberPunk</h1>
+    <nav>
+      <ul>
+        <li><a href="trangchu.html">HOME</a></li>
+        <li id="login-link">
+          <a>LOGIN</a>
+          <div class="dropdown" id="login-dropdown">
+            <div class="auth-tabs">
+              <span class="auth-tab" onmouseenter="showForm('login')">Login</span>
+              <span class="auth-tab" onmouseenter="showForm('register')">Register</span>
+            </div>
+            <div class="form-box" id="login-form">
+              <input type="text" placeholder="Tên tài khoản" />
+              <input type="password" placeholder="Mật khẩu" />
+              <button>Login</button>
+            </div>
+            <div class="form-box" id="register-form">
+              <input type="text" placeholder="Tên tài khoản" />
+              <input type="email" placeholder="Email" />
+              <input type="password" placeholder="Mật khẩu" />
+              <input type="password" placeholder="Xác nhận mật khẩu" />
+              <button>Register</button>
+            </div>
+          </div>
+        </li>
+        <li><a href="gioithieu.html">CONTAC</a></li>
+        <li><a href="lienhe.html">REVIEW</a></li>
+        <li><a href="event.html">EVENT</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Section 1 -->
+    <div class="vertical-section">
+      <div class="section-image" style="background-image: url('https://cdn-s.cdprojektred.com/news/7c4482bb2a88253bef266c59fc00bd55_q90_1280x720.jpeg');"></div>
+      <div class="section-content">
+        <h2>CyberCity: Ultimate Update</h2>
+        <p>Phiên bản mới nhất mang đến tính năng vượt trội và đồ họa đỉnh cao cho game thủ.</p>
+      </div>
+    </div>
+
+    <!-- Section 2 -->
+    <div class="vertical-section">
+      <div class="section-image" style="background-image: url('https://cdn-s.cdprojektred.com/news/c08c18a69ddeb4392ff1daa63759d198_q90_592x334.png');"></div>
+      <div class="section-content">
+        <h2>Giải Đấu Cyber Arena</h2>
+        <p>Đăng ký tham gia ngay giải đấu CyberArena toàn quốc với phần thưởng cực khủng!</p>
+      </div>
+    </div>
+
+    <!-- Section 3 -->
+    <div class="vertical-section">
+      <div class="section-image" style="background-image: url('https://cdn-s.cdprojektred.com/news/062f265029772cb5632c5764c64340b17d7548ac_q90_592x334.png');"></div>
+      <div class="section-content">
+        <h2>Photo Mode Challenge</h2>
+        <p>Tham gia thử thách chụp ảnh để giành skin độc quyền trong CyberCity.</p>
+      </div>
+    </div>
+
+    <!-- Section 4 -->
+    <div class="vertical-section">
+      <div class="section-image" style="background-image: url('https://cdn-s.cdprojektred.com/news/b3b3e8832adcf11c868a9225c3cb80f9_q90_592x334.png');"></div>
+      <div class="section-content">
+        <h2>Cyber Switch 2 Ra Mắt</h2>
+        <p>CyberCity chính thức phát hành trên nền tảng Switch 2 cùng nhiều tính năng độc quyền.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="sitemap">
+      <a href="trangchu.html">Trang Chủ</a> |
+      <a href="gioithieu.html">Giới Thiệu</a> |
+      <a href="lienhe.html">Liên Hệ</a> |
+      <a href="event.html">Event</a>
+    </div>
+    <p>&copy; 2077 CyberCity News Network. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const loginLink = document.getElementById("login-link");
+    const dropdown = document.getElementById("login-dropdown");
+    const loginForm = document.getElementById("login-form");
+    const registerForm = document.getElementById("register-form");
+
+    loginLink.addEventListener("mouseenter", () => {
+      dropdown.style.display = "block";
+    });
+
+    loginLink.addEventListener("mouseleave", () => {
+      dropdown.style.display = "none";
+    });
+
+    function showForm(type) {
+      if (type === "login") {
+        loginForm.classList.add("active");
+        registerForm.classList.remove("active");
+      } else if (type === "register") {
+        registerForm.classList.add("active");
+        loginForm.classList.remove("active");
+      }
+    }
+  </script>
+</body>
+</html>
+
+
+
+
+

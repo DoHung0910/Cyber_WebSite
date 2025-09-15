@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Liên Hệ - Cyberpunk</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Orbitron', sans-serif;
+      color: #00ffe1;
+      background-image: url('https://www.hdwallpapers.in/download/johnny_silverhand_v_judy_alvarez_altiera_cunningham_hd_cyberpunk_2077-1366x768.jpg');
+      background-size: cover;
+      background-attachment: fixed;
+      background-position: center;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      background: rgba(0, 0, 0, 0.6);
+      border-bottom: 2px solid #00ffe1;
+      box-shadow: 0 0 10px #00ffe1;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .logo {
+      font-size: 28px;
+      color: #f9ff00;
+      text-shadow: 0 0 8px #ff00ff;
+    }
+
+    .nav-links a {
+      margin-left: 25px;
+      text-decoration: none;
+      color: #00ffe1;
+      font-weight: bold;
+      text-shadow: 0 0 6px #00ffe1;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #f9ff00;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px 20px;
+    }
+
+    header h1 {
+      font-size: 48px;
+      color: #f9ff00;
+      text-shadow: 0 0 10px #f9ff00, 0 0 20px #ff00ff;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 30px;
+      background-color: rgba(0, 0, 0, 0.4);
+      border: 2px solid #00ffe1;
+      border-radius: 15px;
+      box-shadow: 0 0 20px #00ffe1;
+    }
+
+    h2 {
+      color: #ff00ff;
+      text-align: center;
+      margin-bottom: 30px;
+      text-shadow: 0 0 6px #ff00ff;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    label {
+      margin-bottom: 8px;
+      color: #fff;
+      text-shadow: 0 0 4px #00ffe1;
+    }
+
+    input, textarea {
+      padding: 10px;
+      margin-bottom: 20px;
+      border: 2px solid #00ffe1;
+      border-radius: 8px;
+      background-color: #000;
+      color: #fff;
+      font-size: 16px;
+    }
+
+    textarea {
+      resize: vertical;
+      height: 100px;
+    }
+
+    button {
+      padding: 12px;
+      background: #00ffe1;
+      color: #000;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #f9ff00;
+    }
+
+    .email-box {
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .email-box input {
+      padding: 12px;
+      width: 60%;
+      max-width: 400px;
+      border: 2px solid #00ffe1;
+      border-radius: 8px;
+      background: #000;
+      color: #fff;
+      margin-bottom: 10px;
+    }
+
+    .email-box button {
+      padding: 12px 25px;
+      background: #00ffe1;
+      color: #000;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+      margin-left: 10px;
+    }
+
+    .email-box button:hover {
+      background: #f9ff00;
+    }
+
+    #email-message {
+      margin-top: 10px;
+      color: #ff00ff;
+    }
+
+    footer {
+      margin-top: 60px;
+      text-align: center;
+      color: #ccc;
+      border-top: 2px solid #00ffe1;
+      padding-top: 20px;
+      text-shadow: 0 0 5px #00ffe1;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">Cyberpunk</div>
+    <div class="nav-links">
+      <a href="trangchu.html">HOME</a>
+      <a href="gioithieu.html">REVIEW</a>
+      <a href="lienhe.html">CONTAC</a>
+      <a href="event.html">EVENT</a>
+    </div>
+  </nav>
+
+  <header>
+    <h1>LIÊN HỆ VỚI CHÚNG TÔI</h1>
+  </header>
+
+  <div class="container">
+    <h2>Thông tin liên hệ</h2>
+    <form>
+      <label for="name">Họ và tên:</label>
+      <input type="text" id="name" placeholder="Nhập họ và tên..." required />
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" placeholder="Nhập email của bạn..." required />
+
+      <label for="phone">Số điện thoại:</label>
+      <input type="tel" id="phone" placeholder="Nhập số điện thoại..." />
+
+      <label for="message">Nội dung liên hệ:</label>
+      <textarea id="message" placeholder="Viết nội dung bạn muốn gửi..."></textarea>
+
+      <button type="submit">Gửi liên hệ</button>
+    </form>
+
+    <div class="email-box">
+      <h2>Theo dõi tin tức Cyberpunk</h2>
+      <input type="email" id="email-input" placeholder="Nhập email của bạn..." />
+      <button onclick="submitEmail()">Gửi</button>
+      <p id="email-message"></p>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2077 CyberCity Game Studios. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function submitEmail() {
+      const emailInput = document.getElementById("email-input");
+      const message = document.getElementById("email-message");
+
+      if (!emailInput.value.includes("@")) {
+        message.textContent = "Vui lòng nhập email hợp lệ.";
+        message.style.color = "red";
+      } else {
+        message.textContent = "Cảm ơn bạn đã đăng ký theo dõi!";
+        message.style.color = "#00ffe1";
+        emailInput.value = "";
+      }
+    }
+  </script>
+
+</body>
+</html>
